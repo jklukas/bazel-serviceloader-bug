@@ -32,7 +32,7 @@ public class MyServiceImpl implements MyService {
         System.out.println("MyServiceImpl is working from %s!");
     }
 }
-""" % ctx.attr.repo_name)
+""" % (ctx.attr.repo_name, ctx.attr.repo_name))
     
     # Create the META-INF/services file for ServiceLoader
     ctx.file(
