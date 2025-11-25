@@ -1,0 +1,12 @@
+java_binary(
+    name = "consumer",
+    srcs = ["ServiceConsumer.java"],
+    main_class = "com.example.ServiceConsumer",
+    # Include both service libraries as runtime dependencies
+    # This is the key: multiple repos from the same extension
+    runtime_deps = [
+        "@service_lib1//:service",
+        "@service_lib2//:service",
+    ],
+)
+
